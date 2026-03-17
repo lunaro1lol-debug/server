@@ -1,0 +1,19 @@
+# Minecraft server artifacts
+logs/
+crash-reports/
+*.log
+*.log.*
+
+# Fabric artifacts
+fabric-server-launch.jar
+fabric-installer.jar
+
+# World data
+world/
+world_the_end/
+world_nether/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
